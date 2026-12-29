@@ -1,0 +1,26 @@
+customer_id,branch,category,channel,customer_segment,unit_price,quantity,discount_pct,shipping_days,tenure_months,order_frequency,days_since_last_order,support_tickets,return_rate,customer_satisfaction,avg_order_value
+CUST-20913,Riyadh,Home & Living,Mobile App,VIP,108.78,5,0.109,3.0,28,9,15,1,0.24,3.9,483.36
+CUST-20702,Giza,Beauty & Care,Mobile App,Regular,47.71,2,0.119,6.0,48,16,21,0,0.031,3.4,69.41
+CUST-21266,Giza,Beauty & Care,In-Store,Regular,45.63,4,0.021,0.0,14,5,1,0,0.277,4.3,214.53
+CUST-20002,Riyadh,Fashion,In-Store,Regular,37.29,2,0.023,0.0,40,11,21,0,0.188,4.0,60.2
+CUST-20517,Giza,Electronics,Website,Regular,281.76,4,0.061,1.0,13,5,33,1,0.131,5.0,1104.77
+CUST-20152,Cairo,Fashion,Website,Regular,84.54,2,0.009,3.0,45,14,26,1,0.122,4.2,165.74
+CUST-20899,Cairo,Sports,Mobile App,Regular,85.22,3,0.058,1.0,40,12,54,0,0.081,4.7,195.19
+CUST-20082,Cairo,Electronics,Website,Regular,204.37,1,0.049,5.0,47,11,39,1,0.268,3.6,195.53
+CUST-21069,Cairo,Beauty & Care,Marketplace,Regular,46.78,1,0.04,4.0,23,3,17,0,0.02,4.9,41.26
+CUST-20579,Cairo,Home & Living,Website,Regular,143.05,2,0.066,6.0,7,3,30,2,0.059,3.1,308.78
+CUST-20866,Cairo,Beauty & Care,Marketplace,Regular,31.83,1,0.076,3.0,22,8,26,1,0.126,3.7,35.78
+CUST-21351,Giza,Electronics,Mobile App,VIP,234.79,4,0.114,5.0,45,11,15,2,0.09,3.0,912.02
+CUST-20965,Alexandria,Electronics,In-Store,VIP,305.83,2,0.009,0.0,33,14,52,0,0.058,4.6,694.42
+CUST-20987,Riyadh,Fashion,Mobile App,New,47.0,1,0.094,2.0,2,3,8,0,0.133,3.9,46.0
+CUST-20547,Dubai,Home & Living,In-Store,VIP,140.13,3,0.102,0.0,43,9,36,1,0.175,4.0,248.72
+CUST-20730,Alexandria,Fashion,Marketplace,Regular,73.14,4,0.102,2.0,33,5,1,2,0.21,3.8,222.71
+CUST-20693,Cairo,Fashion,Website,Regular,52.87,1,0.079,5.0,15,6,55,3,0.126,3.7,49.01
+CUST-20421,Riyadh,Fashion,Website,Regular,95.81,2,0.009,5.0,41,10,29,1,0.301,2.5,181.98
+CUST-21153,Giza,Beauty & Care,Mobile App,At-Risk,48.69,1,0.137,4.0,30,12,136,0,0.088,3.5,47.54
+CUST-20535,Riyadh,Fashion,Mobile App,Regular,109.74,1,0.023,2.0,20,7,37,1,0.016,4.6,94.53
+CUST-21317,Giza,Home & Living,In-Store,New,157.77,1,0.097,0.0,3,1,27,1,0.089,5.0,175.97
+CUST-21100,Cairo,Fashion,Marketplace,Regular,62.62,3,0.033,3.0,42,17,49,4,0.037,3.3,161.78
+CUST-20014,Dubai,Sports,Mobile App,Regular,103.81,1,0.14,2.0,30,8,33,1,0.004,4.2,65.91
+CUST-20220,Giza,Beauty & Care,Website,Regular,62.36,1,0.056,5.0,33,5,22,1,0.026,3.7,62.66
+CUST-20747,Riyadh,Beauty & Care,Mobile App,Regular,47.36,1,0.019,7.0,35,16,10,1,0.134,3.9,41.64

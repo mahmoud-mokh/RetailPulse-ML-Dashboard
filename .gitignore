@@ -1,0 +1,25 @@
+# Python / Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets & local env
+.env
+.streamlit/secrets.toml
+
+# Saved model artifacts & temporary exports
+models/*.joblib
+exports/
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

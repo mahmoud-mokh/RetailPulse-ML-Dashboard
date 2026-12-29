@@ -1,0 +1,15 @@
+# Core UI
+streamlit>=1.57.0
+
+# Data Manipulation & Excel I/O
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.5
+
+# Interactive Charts
+plotly>=5.24.0
+
+# Machine Learning
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+joblib>=1.4.0
